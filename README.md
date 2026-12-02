@@ -41,6 +41,7 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [2026-10-28 — ajaline varjamine spordis, automaatne imiteerimine üle kultuuride ning muusika Jungi traditsioonis](intakes/2026-10-28.md). Kolm 2026+ leidu seitsmest avatud suunast; empiiriline, nulltulemuse ja ajaloolis-tõlgenduslik tõend on eristatud.
 - [2026-11-18 — huvi ja pingutuse kulu, veebiloengu tähelepanuvihje, hipokampuse suhtekaart ning jagatud huumor](intakes/2026-11-18.md). Neli 2026+ leidu kaheksast avatud suunast; üks varasem ligipääsutakistus lahendati täisteksti kontrolliga.
 - [2026-11-25 — ümbermõtestamise ajusignatuur, avatud platseebo ja loovus, paindlikkusmeelelaad ning kollektiivse mälu nihkuv lähtetase](intakes/2026-11-25.md). Neli 2026+ leidu seitsmest avatud suunast; kaks vana eeltrükiga ajakirjaversiooni jäid välja ja Jungi kandidaat ootele.
+- [2026-12-02 — üksildus ja sündmusepiirid, vaimuseisundite järeldamine, teadvelolek spordis ning pulsitagasiside](intakes/2026-12-02.md). Neli 2026+ leidu seitsmest avatud suunast; kolm täistekstita kandidaati jäid ootele.
 
 ## Teemakirjed
 
@@ -88,4 +89,8 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [Avatud platseebo ja loovustunne](topics/loovus/avatud-platseebo-ja-loovustunne.md).
 - [Paindlikkusmeelelaad ja emotsionaalsed ressursid](topics/emotsioonid/paindlikkusmeelelaad-ja-emotsionaalsed-ressursid.md).
 - [Nihkuv lähtetase ja kollektiivne mälu](topics/sotsiaalne-kognitsioon/nihkuv-lahtetase-ja-kollektiivne-malu.md).
+- [Üksildus ja sündmuste segmenteerimine](topics/sotsiaalne-kognitsioon/uksildus-ja-sundmuste-segmenteerimine.md).
+- [Vaimuseisundite järeldamine ja ajustimulatsioon](topics/sotsiaalne-kognitsioon/vaimuseisundite-jareldamine-ja-ajustimulatsioon.md).
+- [Reaalajas pulsitagasiside ja liikumismotivatsioon](topics/motivatsioon/reaalajas-pulsitagasiside-ja-liikumismotivatsioon.md).
+
 
