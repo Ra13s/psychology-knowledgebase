@@ -30,10 +30,20 @@ Huang jt uurisid 72 meditatsioonikogemuseta tervet 18–35-aastast mandariini ke
 
 **Staatus: esialgne kontrollitud tulemus.** Rühmad olid ebavõrdsed, kontroll oli passiivne, eelregistreeringut ei kinnitatud, järelmõõtmist polnud ja ülekanne jäi ühe laboriülesande piiresse. Uuritud annus oli 15 minutit päevas 18 päeva; see ei tõesta, et lühem harjutus toimib samamoodi ega et muutus püsib. Ebamugavuse suurenedes tasub lõpetada.
 
+## 2026 täiendus: sportlaste tähelepanu ja vooseisundi metaanalüüs
+
+Zhan jt koondasid 16 randomiseeritud uuringut 969 sportlasega. Üheteistkümne tähelepanu-uuringu koondmõju oli suur (Hedgesi *g* = 0,85; 95% usaldusvahemik 0,47–1,23), kuid uuringutevaheline heterogeensus oli samuti väga suur (*I*² = 83,2%). Viie vooseisundi uuringu mõju oli väiksem (*g* = 0,36; 0,02–0,69; *I*² = 30,7%). [4]
+
+Uuringutaseme metaregressioon seostas 100 lisaminutit umbes 0,15 standardhälbe võrra suurema mõjuga. See ei ole inimese põhjuslik doosivastus: pikemad programmid võisid erineda ka juhendamise, valimi või kvaliteedi poolest. Individuaalsete vormide arvuline eelis ei olnud rühmaformaadist statistiliselt usaldusväärne.
+
+**Staatus: mõõdukalt toetatud koondtulemus, protokoll ebakindel.** Randomiseeritud uuringute koond toetab tähelepanumõju võimalikkust, ent suur heterogeensus ei luba soovitada üht universaalset harjutust ega minimaalset kestust. Praktilises katses tasub valida üks muutumatu programm ja tähelepanumõõdik ette; näiteks neljanädalane vaatlusaken oleks illustratiivne, mitte valideeritud doos.
+
 ## Allikad
 
 1. Lindsay, E. K., Young, S., Smyth, J. M., Brown, K. W. ja Creswell, J. D. *Acceptance lowers stress reactivity: Dismantling mindfulness training in a randomized controlled trial*. Psychoneuroendocrinology 87:63–73. [DOI](https://doi.org/10.1016/j.psyneuen.2017.09.015), [PubMed](https://pubmed.ncbi.nlm.nih.gov/29040891/), [autori täistekst](https://www.researchgate.net/publication/320365584_Acceptance_lowers_stress_reactivity_Dismantling_mindfulness_training_in_a_randomized_controlled_trial).
 2. Lindsay, E. K. jt. *Mindfulness training reduces loneliness and increases social contact in a randomized controlled trial*. PNAS 116(9):3488–3493, veebis 11.02.2019. [DOI](https://doi.org/10.1073/pnas.1813588116), [artikli PDF](https://selfdeterminationtheory.org/wp-content/uploads/2019/07/2019_LindsayWarrenBrown_PNAS.pdf).
 3. Huang, Y., Guo, J.-H., Zheng, S. ja Chun, J. *Enhancing attention network and neural efficiency through brief mindfulness meditation*. npj Science of Learning, 23.09.2026. [Täistekst](https://doi.org/10.1038/s41539-026-00455-1).
+4. Zhan, Y. jt. *The effects of mindfulness-based interventions on attention and flow in athletes: a meta-analysis of randomized controlled trials*. Frontiers in Psychology, 30.11.2026. [Täistekst](https://doi.org/10.3389/fpsyg.2026.1979105).
 
-Seotud: [13.09.2026 süntees](../../intakes/2026-09-13.md), [07.10.2026 intake](../../intakes/2026-10-07.md).
+Seotud: [13.09.2026 süntees](../../intakes/2026-09-13.md), [07.10.2026 intake](../../intakes/2026-10-07.md), [02.12.2026 intake](../../intakes/2026-12-02.md).
+
