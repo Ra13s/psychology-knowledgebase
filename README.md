@@ -42,6 +42,7 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [2026-11-18 — huvi ja pingutuse kulu, veebiloengu tähelepanuvihje, hipokampuse suhtekaart ning jagatud huumor](intakes/2026-11-18.md). Neli 2026+ leidu kaheksast avatud suunast; üks varasem ligipääsutakistus lahendati täisteksti kontrolliga.
 - [2026-11-25 — ümbermõtestamise ajusignatuur, avatud platseebo ja loovus, paindlikkusmeelelaad ning kollektiivse mälu nihkuv lähtetase](intakes/2026-11-25.md). Neli 2026+ leidu seitsmest avatud suunast; kaks vana eeltrükiga ajakirjaversiooni jäid välja ja Jungi kandidaat ootele.
 - [2026-12-02 — üksildus ja sündmusepiirid, vaimuseisundite järeldamine, teadvelolek spordis ning pulsitagasiside](intakes/2026-12-02.md). Neli 2026+ leidu seitsmest avatud suunast; kolm täistekstita kandidaati jäid ootele.
+- [2026-12-09 — uudsus enne ülesannet, hetkeärevus ja ruumimälu, kodune kognitiivne treening, inimese–tehisaru loovus ning unenäo emotsioon](intakes/2026-12-09.md). Viis 2026+ leidu kaheksast avatud suunast; 2025 eelkäija eristati 2026 lisakatsetest ja üks varasem ligipääsutakistus lahenes.
 
 ## Teemakirjed
 
@@ -92,5 +93,8 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [Üksildus ja sündmuste segmenteerimine](topics/sotsiaalne-kognitsioon/uksildus-ja-sundmuste-segmenteerimine.md).
 - [Vaimuseisundite järeldamine ja ajustimulatsioon](topics/sotsiaalne-kognitsioon/vaimuseisundite-jareldamine-ja-ajustimulatsioon.md).
 - [Reaalajas pulsitagasiside ja liikumismotivatsioon](topics/motivatsioon/reaalajas-pulsitagasiside-ja-liikumismotivatsioon.md).
+- [Uudsus, mälu ja hargnev mõtlemine](topics/oppimine/uudsus-malu-ja-hargnev-motlemine.md).
+- [Hetkeärevus ja ruumimälu](topics/emotsioonid/hetkearevus-ja-ruumimalu.md).
+- [Iseseisev arvutipõhine kognitiivne treening](topics/malu/iseseisev-kognitiivne-treening.md).
 
 
