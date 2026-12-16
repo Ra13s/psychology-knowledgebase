@@ -32,4 +32,12 @@ Võib teha ohutu enesevaatluse: kujuta sama stseeni kahel korral, üks kord kohe
 
 1. Nagai, Y., Arooj, S., Futeran-Blake, T. R. jt. *Interoception predicts mental imagery vividness: exploring a key relationship*. Scientific Reports 16, 14181, 19.03.2026. [DOI](https://doi.org/10.1038/s41598-026-43805-0).
 
-Seotud: [23.09.2026 süntees](../../intakes/2026-09-23.md).
+## 16.12.2026 täiendus: subjektiivne täpsus ja tähelepanu
+
+Kvamme ja Silvanto 2026 töö lisas teise küsimuse: kuidas käivad koos inimese hinnang oma kehasignaalide täpsusele ja kehale suunatud tähelepanu. Ligikaudu 832 Ühendkuningriigi täiskasvanu ühekordses veebiuuringus seostusid madalam subjektiivne täpsus ja suurem tähelepanu kumbki aleksitüümiaga. Somaatilise distressi puhul oli täpsuse kaitsev seos tugevam suure tähelepanu juures, kuid interaktsioon oli kõige kindlam valu katastrofiseerimise ja nõrgim kehaliste sümptomite puhul. [2]
+
+K-keskmiste klasterdus andis kirjeldavad „hüpervalvsa”, „ebakindla” ja „tõhusa” profiili. Neid ei tohi käsitleda diagnooside ega loomulike inimtüüpidena: uuring polnud eelregistreeritud, kõik põhimuutujad olid eneseraportid ja mõõtmised tehti samal ajal. See täiendus rõhutab, et objektiivne kehasignaali tabamine, subjektiivne täpsus ja tähelepanu on eri konstruktid. [2]
+
+2. Kvamme, T. L. ja Silvanto, J. *Interoceptive profiling identifies separable somatic and alexithymic contributors to mental health*. Communications Psychology, 11.12.2026. [DOI](https://doi.org/10.1038/s44271-026-00567-9).
+
+Seotud: [23.09.2026 süntees](../../intakes/2026-09-23.md), [16.12.2026 süntees](../../intakes/2026-12-16.md).
