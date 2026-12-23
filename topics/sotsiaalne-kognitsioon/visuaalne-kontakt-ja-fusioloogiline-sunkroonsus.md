@@ -35,3 +35,15 @@ Mitte veel usaldusväärne „hack”. Tulemuse mõistlik kasutus on pigem konts
 1. Koul, A. & Novembre, G. *Interpersonal Synchronization of Autonomic Physiology via Mere Visual Contact*. Annals of the New York Academy of Sciences, 16.06.2026. [DOI](https://doi.org/10.1111/nyas.70322).
 
 Seotud: [23.09.2026 süntees](../../intakes/2026-09-23.md).
+
+## 2026-12-23 täiendus: naeratuste sünkroonsus rühmas
+
+Putra jt uurisid 187 last 34 nelja- kuni kuueliikmelises rühmas. Lapsed kuulasid juttu ja arutasid seda; automaatne naeratuse tuvastus valideeriti inimhindajatega. Naeratuste suunatud sünkroonsus tähendas määra, millega ühe lapse naeratus järgnes teise omale. [2]
+
+Kõrgema keskmise sünkroonsusega lapsed hindasid rühma turvalisemaks, kaasavamaks ja koostöisemaks. Täismudel seletas grupikliima hinnangu variatsioonist 54%, kuid aktiivse arutelu ja passiivse kuulamise ennustusmustrid erinesid. Lähedus, sõprus ja jagatud identiteet seostusid sünkroonsusega rohkem kui populaarsus või liidristaatus. [2]
+
+**Staatus: esialgne korrelatsiooniline marker.** Eelregistreerimine tehti pärast andmekogumist, valim tuli ühest koolist ja põhjuslik suund on teadmata. Naeratamist ei tule muuta normiks ega inimese kuuluvuse testiks.
+
+2. Putra, P. jt. *Smile synchrony as a marker of children’s group interaction quality*. Communications Psychology, 17.12.2026. [DOI](https://doi.org/10.1038/s44271-026-00557-x).
+
+Seotud: [23.12.2026 süntees](../../intakes/2026-12-23.md).

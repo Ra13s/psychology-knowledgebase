@@ -44,6 +44,7 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [2026-12-02 — üksildus ja sündmusepiirid, vaimuseisundite järeldamine, teadvelolek spordis ning pulsitagasiside](intakes/2026-12-02.md). Neli 2026+ leidu seitsmest avatud suunast; kolm täistekstita kandidaati jäid ootele.
 - [2026-12-09 — uudsus enne ülesannet, hetkeärevus ja ruumimälu, kodune kognitiivne treening, inimese–tehisaru loovus ning unenäo emotsioon](intakes/2026-12-09.md). Viis 2026+ leidu kaheksast avatud suunast; 2025 eelkäija eristati 2026 lisakatsetest ja üks varasem ligipääsutakistus lahenes.
 - [2026-12-16 — involutsioon ja edukriteeriumid, virtuaalloodus, interotseptsioon ning mälu reaktiveerimine](intakes/2026-12-16.md). Neli 2026+ leidu kaheksast sisuliselt avatud suunast; eksperimentaalne, korrelatsiooniline ja teoreetiline tõend on eristatud.
+- [2026-12-23 — atribuuditõlge, naeratuste sünkroonsus, sotsiaalse tagasiside nulltulemus ja lucid-teadlikkuse dünaamika](intakes/2026-12-23.md). Neli 2026+ leidu kaheksast avatud suunast; kaks täistekstita kandidaati ja üks registriduplikaat jäid välja.
 
 ## Teemakirjed
 
@@ -100,5 +101,7 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [Involutsioon ja kitsad edukriteeriumid](topics/sotsiaalne-kognitsioon/involutsioon-ja-edukriteeriumid.md).
 - [Virtuaalloodus ja taastavus](topics/heaolu/virtuaalloodus-ja-taastavus.md).
 - [Meenutamine ja uneaegne mälureaktiveerimine](topics/oppimine/meenutamine-ja-unereaktiveerimine.md).
+- [Atribuuditõlge ja valik](topics/otsustamine/atribuuditolge-ja-valik.md).
+- [Sotsiaalne tagasiside ja pidurduskontroll](topics/tahelepanu/sotsiaalne-tagasiside-ja-pidurdus.md).
 
 
