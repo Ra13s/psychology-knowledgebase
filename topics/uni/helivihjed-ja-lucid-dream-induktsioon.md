@@ -31,3 +31,15 @@ Sellest uuringust ei teki veel põhjendatud kodust protokolli. Uuring toimus REM
 1. Wang, X., Heitmann, J., De Neri, L. & Erlacher, D. *Revisiting auditory-triggered reality checks in lucid dream induction: A sleep laboratory study*. International Journal of Dream Research 19(1), 173–180, 21.04.2026. [DOI](https://doi.org/10.11588/ijodr.2026.1.115408).
 
 Seotud: [23.09.2026 süntees](../../intakes/2026-09-23.md), [N2-uni ja taipamine](n2-uni-ja-taipamine.md), [dream-engineering lugu](../../stories/2026-09-13-kas-unenaole-saab-anda-ulesande.md).
+
+## 2026-12-23 täiendus: lucid-teadlikkuse dünaamika
+
+Demšar jt analüüsisid mikrofenomenoloogiliste intervjuudega 22 REM-unes silmasignaaliga kinnitatud episoodi 14 inimeselt. 19 episoodi sisaldasid immersiivset unenäomaailma, kolm olid piirilised: osaleja tundis end laborivoodis ärkvel, kuid oli füsioloogiliselt REM-unes ja andis tahtliku signaali. [2]
+
+Lucid-teadlikkus võis kujuneda uudishimulikust uurimisest, vastuolu märkamisest, emotsionaalsest pingest või olla episoodi alguses juba osaliselt kohal. Silmasignaal ei olnud neutraalne ajatempel: see võis teadlikkust toetada, kuid ka unenäomaailma destabiliseerida. Intervjuus tuvastatud täielik teadlikkus ja lühikese küsimustiku maksimumskoor ei langenud sageli kokku. [2]
+
+**Staatus: tugev kvalitatiivne kirjeldus, mitte induktsioonikatse.** Valim hõlmas ainult signaali suutnud laboriepisode, osa inimesi andis mitu episoodi ja kirjeldus oli tagasivaateline. Tulemus täpsustab, mida „lucid” võib tähendada; see ei tõesta uut kodust meetodit.
+
+2. Demšar, E. jt. *Becoming lucid: micro-phenomenological dynamics of signal-verified lucid dreaming*. Neuroscience of Consciousness, 22.12.2026. [DOI](https://doi.org/10.1093/nc/niag082).
+
+Seotud: [23.12.2026 süntees](../../intakes/2026-12-23.md), [unenägude semantika ja päevik](unenagude-semantika-ja-paevik.md).
