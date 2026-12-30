@@ -29,6 +29,8 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 
 ## Mitmeteemalised ülevaated
 
+- [2026-12-30 — töömälu tähelepanuvihje, elaboratiivne õppimine, digitaalne teadvelolek, unenäomõõtmine ja pahatahtlik loovus](intakes/2026-12-30.md). Viis 2026+ leidu seitsmest sisuliselt avatud suunast; täistekstita kujutluse ja unenäo emotsiooniregulatsiooni kandidaadid jäid kõrvale.
+
 - [2026-09-13 — vari, WOOP, meditatsioon, taipamine ja vestlusküsimused](intakes/2026-09-13.md). Viis valitud leidu kuuest sisuliselt hinnatud suunast; praktilised rakendused ja kõrvale jäänud kandidaadid.
 - [2026-09-16 — teadmislüngad, mälupalee, kõndiv loovus, distantseeritud sisekõne ja kehatunnetus](intakes/2026-09-16.md). Viis eri valdkonna leidu ning kaks teadlikult edasi lükatud „mindhack'i” kandidaati.
 - [2026-09-23 — AI proovipartner, kognitiivne offloading, kehastatud kujutlus, füsioloogiline sünkroonsus ja lucid-dream vihjed](intakes/2026-09-23.md). Ainult 2026+ uus materjal; viis valitud leidu üheksast hinnatud suunast.
@@ -103,5 +105,9 @@ Repo ei ole isiklik vaimse tervise päevik. Ära lisa vestlusajalugu, isiklikke 
 - [Meenutamine ja uneaegne mälureaktiveerimine](topics/oppimine/meenutamine-ja-unereaktiveerimine.md).
 - [Atribuuditõlge ja valik](topics/otsustamine/atribuuditolge-ja-valik.md).
 - [Sotsiaalne tagasiside ja pidurduskontroll](topics/tahelepanu/sotsiaalne-tagasiside-ja-pidurdus.md).
+- [Tähelepanuvihje ja töömälu](topics/oppimine/tahelepanuvihje-ja-toomalumalu.md).
+- [Elaboratiivne töötlus ja meenutamine](topics/oppimine/elaboratiivne-tootlus-ja-meenutamine.md).
+- [Digitaalne teadvelolek ja paindlikkus](topics/meditatsioon/digitaalne-teadvelolek-ja-paindlikkus.md).
+- [Sotsiaalärevus ja pahatahtlik loovus](topics/loovus/sotsiaalarevus-ja-pahatahtlik-loovus.md).
 
 

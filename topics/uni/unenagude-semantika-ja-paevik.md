@@ -35,3 +35,15 @@ Esimeses uuringus kestis päevik 15 päeva. Illustratiivseks seitsmepäevaseks k
 3. Holder, H. S. ja Wamsley, E. J. *Experimentally manipulating dream content by reactivating a remote emotional memory*. SLEEP Advances 7(4), zpag101 (2026), avaldatud 04.09.2026. [DOI](https://doi.org/10.1093/sleepadvances/zpag101).
 
 Seotud: [N2-uni ja taipamine](n2-uni-ja-taipamine.md), [helivihjed ja lucid-dream induktsioon](helivihjed-ja-lucid-dream-induktsioon.md), [14.10.2026 süntees](../../intakes/2026-10-14.md), [21.10.2026 süntees](../../intakes/2026-10-21.md), [9.12.2026 süntees](../../intakes/2026-12-09.md).
+
+## 2026 täiendus: unenägude teadvuse mõõtmise ülevaade
+
+Balkaya jt süstemaatiline ülevaade hindas 13 unenäoteadvuse eneseraporti instrumenti COSMIN-i mõõteomaduste järgi. Enamik uuringuid kasutas üliõpilasi ja ainult üks kontrollis unestaadiumi polüsomnograafiaga. Ükski instrument ei olnud näidanud mõõteinvariantsust unenäo ja ärkveloleku vahel; LuCiD kattis kõige rohkem fenomenoloogilisi dimensioone ning oli ainus, mille valideerimisel kasutati polüsomnograafiliselt kontrollitud ärkamisi. [4]
+
+Ülevaate praktiline väärtus on metodoloogiline: unenäopäevik ei peaks segama kokku unenäo episoodi, meenutamisvõimet ja uskumusi unenägude kohta. Autorid soovitavad fikseerida ärkamise ja raporti vahelise viivituse, kasutada lühikest episooditaseme küsimustikku ning kombineerida eneseraportit füsioloogilise salvestusega, kui eesmärk on võrrelda und ja ärkvelolekut.
+
+**Staatus: tugev metoodiline süntees, mitte uus põhjuslik unenäofakt.** Protokoll polnud eelregistreeritud, otsing piirdus inglise ja türgi keelega ning ülevaade hindas peamiselt instrumentide algseid valideerimisuuringuid. Kodune päevik on seega enesevaatluse tööriist, mitte teadvusseisundi diagnoos.
+
+## Allikas
+
+4. Balkaya, Z. T. jt. *Measuring the mind in dreams: a systematic review of challenges and advances in dream consciousness assessment*. Frontiers in Human Neuroscience 20, 2031134, 16.12.2026. [DOI](https://doi.org/10.3389/fnhum.2026.2031134), [täistekst](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2031134/full).
